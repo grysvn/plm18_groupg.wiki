@@ -1,0 +1,133 @@
+Bartok Variant: Our spin on Crazy 8s
+
+Similarities:
+    Clockwise Play
+    Score is kept as aggregate value for the duration of the game
+    Game is finished when a player (overall loser) reaches a predetermined score
+
+Differences:
+    Tricks are taken in Hearts but not in Bartoc
+    There is a play/discard pile in Bartoc but not in Hearts
+
+What can a player do:
+    Hearts: A player must:
+    Follow suit of the suit that is led
+    Cannot lead hearts until hearts are “broken”
+        Breaking hearts: If a player does not have the suit that is lead, they can play any card in their hand. The first         
+             time this happens with a heart is breaking hearts.
+        If a player has the lead, hearts have not been broken, and their hand only contains hearts, they may lead a heart 
+             (Thus breaking hearts) 
+
+
+    Bartok Variant:
+        Play card that matches the face up card in value
+        Play card that matches the face up card in suit
+        Play an 8 (and choose any suit)
+        Can be the same suit
+        Draw from the draw-pile
+
+How should the common space be structured:
+    Hearts:
+        Common space where each player can play one card per trick
+        Space for each players hand
+        Place to show tricks/total points that a player has accumulated in the current hand/game
+        Name for each player
+Bartok Variant:
+    Common space including:
+        Draw Pile
+        Discard Pile
+        Space for each players hand
+        Name for each player
+
+How to draw a card:
+    Hearts: No cards are drawn in hearts
+    Bartok Variant: Cards may only be drawn from the face-down draw stack. No drawing can be done from the discard pile
+
+How to exchange a card, give or take from another player:
+    Hearts: There is a four hand rotation of passing cards. First, each player passes 3 cards to the left, next each         
+           player passes three cards to the right, next each player passes 3 cards “Across”, lastly, no cards are passed.
+    Bartok Variant: Card are not passed between players
+
+How to reveal information:
+    Hearts: 
+        N/A
+    Bartok Variant:
+        Choose which suit to switch too after playing an 8
+        Key in character or Click button
+
+How to bluff:
+    Hearts:
+        When attempting to shoot the moon (See below), it may be important to bluff/hide that you are doing so. If we set 
+        up the game area to show the amount of points that each player has been accumulating during the hand, it would be 
+        clear when someone is trying to shoot the moon. Therefore, it is imperative to encapsulate this information for 
+        each hand (A player will be able to see the points that they themselves have accumulated in a hand). 
+
+Win conditions:
+    Hearts:	
+        Per hand: none
+        Per game: Point limit is reached by any player
+        Player with the least amount of points at that time wins
+    Bartok Variant:
+        Per hand: A player plays all of their cards
+        Per game: Point limit is reached by any player
+        Player with the least amount of points at that time wins
+
+Lose conditions:
+    Hearts:
+        Per Hand: None
+        Per Game: Player reaches point limit
+    Bartok Variant:
+        Per Hand: Other player plays all of their cards
+        Per Game: Player reaches point limit
+
+Start states/deals/hands/piles:
+    Hearts:
+        All cards are dealt out
+        Cards can be taken out of the deck given 3 or 5 player game
+        Players swap cards based on information above
+        Player that has the 2 of clubs plays first
+    Bartok Variant:
+        8 cards are dealt to each player
+        Deck is placed in the middle
+        Top card is revealed to show where to start
+        Play begins with the player to the left of the dealer
+        If the face up card is an 8, the starting player picks the starting suit
+
+Turn Structure:
+    Hearts:
+        Clockwise play
+    Bartok Variant:
+        Clockwise play
+
+How to make the game fun:
+    Hearts: 
+        Shooting the moon is very difficult to do without the other players catching on early enough to stop you.
+        Trying your best to stop someone from acquiring score cards and not being able to
+        It is enjoyable to take a heart or two in a hand in order to keep an opponent from shooting the moon, therefore 
+        sticking them with 20+ points
+    Bartok Variant: 
+
+Extra Rules:
+    Hearts:
+        Shooting the moon
+        During a single hand of Hearts, if you acquire all scoring cards (13 Hearts, and the Queen of Spades) then that 
+        player will get zero points, and all other players will get 26 points
+    Bartok Variant:
+        Playing a 7
+            Skips the next player in the rotation
+        Playing a Jack
+            Reverses order of play
+        Playing a 2
+            Next player must draw 2 cards
+        Playing a Joker??
+            Next player must pick 5 cards
+
+Scoring:
+    Hearts: 
+        Each heart = 1 point
+        Queen of Spades = 13 points
+    Bartok Variant:
+        8s = 50 points
+        Face Cards = 10
+        All other cards = face value
+
