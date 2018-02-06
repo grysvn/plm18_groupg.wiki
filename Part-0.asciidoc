@@ -18,7 +18,6 @@ What can a player do:
         If a player has the lead, hearts have not been broken, and their hand only contains hearts, they may lead a heart 
              (Thus breaking hearts) 
 
-
     Bartok Variant:
         Play card that matches the face up card in value
         Play card that matches the face up card in suit
